@@ -1,3 +1,5 @@
+
+
 # EasyDingTalkRobot
 
 [![GitHub Stars](https://img.shields.io/github/stars/fengsenlin5293/EasyDingTalkRobot?style=social)](https://github.com/fengsenlin5293/EasyDingTalkRobot)
@@ -90,7 +92,7 @@ var message = new Message
    ```
    如果`安全设置`勾选了`加签`，则需要在`settings.json`文件内配置`secret`的值，用于签名计算。
 
-* **配置`settings.json`**
+* **配置`settings.json`（默认从当前程序集所在目录读取）**
   ``` json
   {
     "host": "https://oapi.dingtalk.com/robot/send",
